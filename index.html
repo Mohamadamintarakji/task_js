@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <title>Functions</title>
+  </head>
+  <style>
+    body {
+      background-color: #f8f9fa;
+      
+      header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 80vh;
+      }
+      div {
+        width: 400px;
+        height: 400px;
+        background-color: #e4e9ed;
+        border: 1px solid #2c557d;
+        box-shadow: #2c557d 0px 0px 40px;
+      }
+    }
+
+    .btn {
+      width: 200px;
+      font-size: 18px;
+    }
+  </style>
+  <body>
+    <header>
+        <div
+      class="d-flex flex-column justify-content-center align-items-center gap-5 p-5"
+    >
+      <button class="btn btn-success d-block" onclick="getGrade()">
+        Get Your Grade
+      </button>
+      <button class="btn btn-warning d-block" onclick="mobileRecharge()">
+        Mobile Recharge
+      </button>
+      <button class="btn btn-info d-block" onclick="fuelCost()">
+        Fuel Cost
+      </button>
+      <button class="btn btn-primary d-block" onclick="currencyExchange()">
+        Currency Exchange
+      </button>
+    </div>
+
+
+    </header>
+    
+    <script src="./main.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
